@@ -5,9 +5,9 @@ import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
 class LaptopshopApplicationTests {
-
+	// abc
 	@Test
-	void contextLoads() {
+	void contextLoads1() {
 	}
 
 }
